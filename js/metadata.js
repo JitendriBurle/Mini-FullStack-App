@@ -1,0 +1,1 @@
+export const url="https://minifullstack-default-rtdb.asia-southeast1.firebasedatabase.app/"

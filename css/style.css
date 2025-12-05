@@ -1,0 +1,18 @@
+body {
+    background-color: antiquewhite;
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#name {
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px grey;
+}
+#addbtn {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px grey;
+    cursor: pointer;
+    background-color: lightblue;}
